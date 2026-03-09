@@ -1,0 +1,9 @@
+# Generated binary assets — do not commit
+SPZFiles/*
+PLYFiles/*
+ImageFiles/*
+
+# Keep the folders themselves
+!SPZFiles/.gitkeep
+!PLYFiles/.gitkeep
+!ImageFiles/.gitkeep

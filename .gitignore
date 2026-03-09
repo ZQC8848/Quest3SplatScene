@@ -81,7 +81,7 @@ InitTestScene*.unity*
 
 # Addressables default ignores, before user customizations
 /ServerData
-/[Aa]ssets/StreamingAssets/aa*
+/[Aa]ssets/StreamingAssets/
 /[Aa]ssets/AddressableAssetsData/link.xml*
 /[Aa]ssets/Addressables_Temp*
 # By default, Addressables content builds will generate addressables_content_state.bin
@@ -104,6 +104,10 @@ InitTestScene*.unity*
 .DS_Store
 
 # Gaussian Splats
-Assets/GaussianAssets/
-Assets/Splats/
+/[Aa]ssets/GaussianAssets/
+/[Aa]ssets/GS Assets/
+/[Aa]ssets/WorldLabClient/SPZFiles/
+/[Aa]ssets/WorldLabClient/PLYFiles/
+/[Aa]ssets/_Recovery/
+/[Aa]ssets/Splats/
 .vsconfig
